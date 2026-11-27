@@ -1,10 +1,10 @@
-# Calculadora de Subredes IPv4 — FLSM & VLSM
+# 🌐 Calculadora de Subredes IPv4 — FLSM & VLSM
 
 Herramienta de consola en **Python 3 puro** para calcular subredes IPv4 con los métodos FLSM (Máscara de Longitud Fija) y VLSM (Máscara de Longitud Variable). Desarrollada sin la librería `ipaddress` de la biblioteca estándar, implementando todas las conversiones binarias desde cero con aritmética de bits.
 
 ---
 
-## Características
+## ✨ Características
 
 | Funcionalidad | Detalle |
 |---|---|
@@ -17,7 +17,7 @@ Herramienta de consola en **Python 3 puro** para calcular subredes IPv4 con los 
 
 ---
 
-## Requisitos
+## 🚀 Requisitos
 
 - **Python 3.6+** (sin dependencias de terceros)
 
@@ -30,7 +30,7 @@ python3 --version
 
 ---
 
-## Uso
+## ▶️ Uso
 
 ```bash
 python main.py
@@ -51,7 +51,7 @@ Seleccione una opción (1-3):
 
 ---
 
-## Método FLSM
+## 📡 Método FLSM
 
 > **Fixed-Length Subnet Mask** — divide una red classful en subredes de igual tamaño.
 
@@ -89,7 +89,7 @@ Subred 2: Red: 192.168.10.32  | Inicio: 192.168.10.33  | Fin: 192.168.10.62  | B
 
 ---
 
-## Método VLSM
+## 🔀 Método VLSM
 
 > **Variable-Length Subnet Mask** — asigna bloques de tamaño óptimo según los hosts requeridos por cada departamento o segmento de red.
 
@@ -130,7 +130,7 @@ RESUMEN FINAL DEL BLOQUE DE DIRECCIONES:
 
 ---
 
-## Arquitectura del Proyecto
+## 🏗️ Arquitectura del Proyecto
 
 El proyecto aplica el patrón **MVC (Modelo-Vista-Controlador)** dentro de un único archivo:
 
@@ -158,7 +158,7 @@ main.py
 
 ---
 
-## Implementación técnica destacada
+## ⚙️ Implementación técnica destacada
 
 - **Conversión IP ↔ entero de 32 bits:** cada octeto se convierte a binario de 8 dígitos y se concatenan; el resultado se pasa a `int(..., 2)`. Esto permite sumar/restar direcciones con aritmética entera simple.
 - **Máscara de subred:** se construye concatenando `prefijo` unos seguidos de `32 − prefijo` ceros y se convierte al mismo método decimal punteado.
@@ -167,7 +167,7 @@ main.py
 
 ---
 
-## Restricciones del modo FLSM
+## 📋 Restricciones del modo FLSM
 
 | Restricción | Valor |
 |---|---|
@@ -177,12 +177,12 @@ main.py
 
 ---
 
-## Contexto académico
+## 🎓 Contexto académico
 
 Proyecto desarrollado para la **Evaluación VI** de la asignatura **Redes I** en la *Universidad Alejandro de Humboldt*. El requisito principal era no utilizar la librería `ipaddress` de Python, implementando toda la lógica de subredes mediante operaciones binarias y aritmética de enteros.
 
 ---
 
-## Licencia
+## 📄 Licencia
 
 Este proyecto es de uso académico y libre distribución con fines educativos.
